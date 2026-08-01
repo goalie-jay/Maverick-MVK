@@ -67,8 +67,9 @@ function Main(args: String*, argCount: Int32): Int32; begin
 
 		File::WriteLine(main, 'function Main(args: String*, argCount: Int32): Int32;');
 		File::WriteLine(main, 'begin');
+		File::WriteLine(main, '    post 0;');
+		File::WriteLine(main, '    ');
 		File::WriteLine(main, '    Console::PrintLn(\'Hello, world!\');');
-		File::WriteLine(main, '    return 0;');
 		File::WriteLine(main, 'end;');
 
 		File::Close(main);
